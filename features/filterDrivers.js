@@ -1,8 +1,8 @@
-function getDriversByMinpoints(drivers, minPoints){
+function getDriversByMinPoints(drivers, team, minPoints){
     let result = [];
     for(let driver of drivers){
-        if(driver.points > minPoints){
-            result.push(driver.name);
+        if(driver.team === team && driver.points > minPoints){
+            result.push(driver);
 
         }
 
@@ -10,4 +10,4 @@ function getDriversByMinpoints(drivers, minPoints){
     return result;
 }
 
-module.exports = getDriversByMinpoints;
+module.exports = getDriversByMinPoints;
